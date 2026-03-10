@@ -8,7 +8,7 @@ const HomePage = () => {
       <nav className="fixed top-0 w-full bg-white/80 backdrop-blur-xl border-b border-[#F1F3F5] z-50">
         <div className="max-w-7xl mx-auto px-6 py-5 flex items-center justify-between">
           <h1 className="text-2xl font-black text-[#1A1A2E] flex items-center gap-2 tracking-tighter">
-            <span className="text-[#2ECC71]">🌱</span> BHUMISAKHI
+            <span className="text-[#2ECC71]">🌱</span> BHoooMISAKHI
           </h1>
           <div className="flex gap-6 items-center">
             <Link to="/services" className="text-[10px] font-black text-[#636E72] uppercase tracking-[0.2em] hover:text-[#2ECC71] transition-colors">OS Services</Link>
